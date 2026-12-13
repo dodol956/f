@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "생존 아레나",
+    "slug": "survival-arena",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.survivalarena"
+    },
+    "android": {
+      "package": "com.example.survivalarena",
+      "versionCode": 1
+    }
+  }
+}
